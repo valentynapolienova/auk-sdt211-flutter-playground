@@ -1,0 +1,40 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "01 · Demo · First Flutter app",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/weeks/01-booking-limit/demo",
+      "program": "${workspaceFolder}/weeks/01-booking-limit/demo/lib/main.dart"
+    },
+    {
+      "name": "01 · Classwork · Booking starter",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/weeks/01-booking-limit/classwork/starter",
+      "program": "${workspaceFolder}/weeks/01-booking-limit/classwork/starter/lib/main.dart"
+    },
+    {
+      "name": "01 · Classwork · Booking sample",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/weeks/01-booking-limit/classwork/starter",
+      "program": "${workspaceFolder}/weeks/01-booking-limit/classwork/starter/lib/booking_sample.dart"
+    },
+    {
+      "name": "02 · Demo · Kanji quiz",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/weeks/02-product-design/demo",
+      "program": "${workspaceFolder}/weeks/02-product-design/demo/lib/main.dart"
+    },
+    {
+      "name": "02 · Classwork · Which event fits?",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/weeks/02-product-design/classwork/starter",
+      "program": "${workspaceFolder}/weeks/02-product-design/classwork/starter/lib/main.dart"
+    }
+  ]
+}
