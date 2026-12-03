@@ -3,6 +3,10 @@ class Book {
 
   final String title;
   final int? savedPage;
+
+  bool get hasStarted => savedPage != null;
+
+  Book resumeAt(int page) => Book(title: title, savedPage: page);
 }
 
 const books = [

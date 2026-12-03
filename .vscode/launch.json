@@ -38,6 +38,14 @@
       "debuggerType": "dart"
     },
     {
+      "name": "03 · Demo · Dart language features",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/weeks/03-dart-flutter-foundations/demo",
+      "program": "${workspaceFolder}/weeks/03-dart-flutter-foundations/demo/bin/dart_features.dart",
+      "debuggerType": "dart"
+    },
+    {
       "name": "03 · Demo · Reading tracker",
       "type": "dart",
       "request": "launch",
@@ -45,7 +53,7 @@
       "program": "${workspaceFolder}/weeks/03-dart-flutter-foundations/demo/lib/main.dart"
     },
     {
-      "name": "03 · Demo · Café dependencies",
+      "name": "03 · Demo · Café widget tree",
       "type": "dart",
       "request": "launch",
       "cwd": "${workspaceFolder}/weeks/02-product-design/classwork/starter",

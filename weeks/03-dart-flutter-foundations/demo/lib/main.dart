@@ -1,3 +1,4 @@
+import 'package:flutter_svg/flutter_svg.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'book.dart';
@@ -30,7 +31,11 @@ class BookList extends StatelessWidget {
         children: [
           for (final book in books)
             ListTile(
-              leading: const Icon(Icons.menu_book),
+              leading: SvgPicture.asset(
+                'assets/book.svg',
+                width: 32,
+                height: 40,
+              ),
               title: BookSummary(book: book),
               trailing: const Icon(Icons.chevron_right),
               onTap: () => Navigator.of(context).push(

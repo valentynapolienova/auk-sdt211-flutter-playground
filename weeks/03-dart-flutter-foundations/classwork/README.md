@@ -1,34 +1,32 @@
 # Classwork 3 · Recreate a screen and fix its overflow
 
-**30 minutes.** Rebuild the Common Room café menu from the reference. Then find out what happens when the café gives its drink a much longer name.
+**30 minutes, individually or in pairs.** You are reviewing an AI-generated café menu. Your job is to reproduce a layout failure, fix it and defend your choice using the same test before and after.
 
-<img src="menu-reference.png" width="390" alt="Café menu reference with the drink photo, name and ingredients, and price on one row. Pickup information and a Review order button appear below.">
+<img src="menu-reference.png" width="390" alt="Common Room café menu: drink photo left, name and ingredients in the middle, price right, pickup time and Review order below.">
 
-[Open the full-size reference](menu-reference.png)
+[Open the reference image to attach to your coding agent](menu-reference.png)
 
-### 1. Run the starter · 3 min
+### 1. Open the starter and attach the image · 3 min
 
-Start a local practice branch. Open the repository root in VS Code, select **03 · Classwork · Recreate a screen and fix its overflow**, choose Chrome and press **F5**. Tap **Review order**, then return to the menu.
+Open the repository root in VS Code. Select **03 · Classwork · Recreate a screen and fix its overflow**, choose Chrome and press **F5**. Open your coding agent in [starter](starter/). Attach **menu-reference.png** from this folder. Tell the agent to edit the actual app.
 
-### 2. Rebuild the menu · 10 min
+### 2. Generate the first draft · 8 min
 
-Sketch the widget tree for the reference. Which items sit beside each other? Which belong together vertically? Edit the menu body in [lib/main.dart](starter/lib/main.dart). Reuse the drink photo and the existing **Review order** action. Compare your result at 390 logical pixels and check that the button still opens checkout.
+> Recreate the attached café menu in CafeMenu in lib/main.dart. Lay out the drink as a Row with the existing photo, a plain Column for the name and ingredients, and the price. Let each of those three children take its natural width for this first draft. Reuse the existing Review order action. Apply the edit and stop after this version.
 
-Optional AI prompt (attach the reference):
+Run the draft at **390 logical pixels**. Compare the grouping with the reference and tap **Review order**. Point to the outer row and its three content children in the generated code.
 
-> Sketch the parent and children you would use for the drink row. Then update my existing café menu to match this reference. Reuse the photo and the Review order action. Limit your edits to the menu body.
+### 3. Capture the failure · 7 min
 
-### 3. Reproduce the overflow · 7 min
+Change the menu drink name to **Seasonal iced vanilla oat latte with cinnamon cold foam**. In Chrome DevTools, turn on the device toolbar, choose Responsive and set the width to **320**. Run in debug mode. Save the warning or a screenshot of the striped edge. Identify the child that requested too much width. If AI already made the row responsive, temporarily put its plain text column directly in the row and reproduce the first draft.
 
-Change the menu title **Iced oat latte** to **Seasonal iced vanilla oat latte with cinnamon cold foam**. In Chrome DevTools toggle the device toolbar, choose **Responsive**, set the width to **320** and hot reload. Capture the overflow stripe or warning and identify its row. If your first draft already wraps correctly, temporarily place the name-and-ingredients group directly in the row without a width limit. Repeat the same check.
+### 4. Fix it yourself and explain your choice · 12 min
 
-### 4. Fix and explain · 10 min
+Before asking AI anything else, predict one change that would give the middle group a finite width. Apply it yourself. Keep the full name, photo, price and font size. At **320** and **390**, check that the title wraps, the price stays visible, and **Review order** opens checkout.
 
-Predict one change to the widget tree. Keep the long name, price, photo and font size. Repeat the check at **320** and **390**. The full name should wrap, the price should remain visible and **Review order** should still open checkout.
+Show a partner the before and after at 320. Point to the line you changed. Explain **which parent now sets the text width**, **what happens when the row gets narrower**, and **why your fix serves this design better than one alternative**. Use the full title and visible price as evidence.
 
-Show your before-and-after at the same width. Point to the parent that determines the text width. If you used AI, identify one generated line you tested and explain how its behavior changed.
-
-**Terminal launch** from the repository root:
+Terminal launch from the repository root:
 
 ```sh
 cd weeks/03-dart-flutter-foundations/classwork/starter
