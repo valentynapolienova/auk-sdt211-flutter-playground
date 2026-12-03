@@ -28,6 +28,35 @@
       "request": "launch",
       "cwd": "${workspaceFolder}/weeks/02-product-design/classwork/starter",
       "program": "${workspaceFolder}/weeks/02-product-design/classwork/starter/lib/main.dart"
+    },
+    {
+      "name": "03 · Demo · Predict book progress",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/weeks/03-dart-flutter-foundations/demo",
+      "program": "${workspaceFolder}/weeks/03-dart-flutter-foundations/demo/bin/books.dart",
+      "debuggerType": "dart"
+    },
+    {
+      "name": "03 · Demo · Reading tracker",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/weeks/03-dart-flutter-foundations/demo",
+      "program": "${workspaceFolder}/weeks/03-dart-flutter-foundations/demo/lib/main.dart"
+    },
+    {
+      "name": "03 · Demo · Café dependencies",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/weeks/02-product-design/classwork/starter",
+      "program": "${workspaceFolder}/weeks/02-product-design/classwork/starter/lib/main.dart"
+    },
+    {
+      "name": "03 · Classwork · Recreate a screen and fix its overflow",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/weeks/03-dart-flutter-foundations/classwork/starter",
+      "program": "${workspaceFolder}/weeks/03-dart-flutter-foundations/classwork/starter/lib/main.dart"
     }
   ]
 }
