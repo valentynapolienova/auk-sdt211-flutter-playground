@@ -1,5 +1,5 @@
 name: event_design_lab
-description: "Compare three designs for a campus event list."
+description: "Try the Common Room campus café checkout."
 publish_to: 'none'
 version: 0.1.0+1
 
@@ -18,3 +18,5 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+  assets:
+    - assets/iced_oat_latte.jpg

@@ -1,11 +1,11 @@
 {
-    "name": "Campus Events",
-    "short_name": "Campus Events",
+    "name": "Common Room",
+    "short_name": "Common Room",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "Compare three designs for a campus event list.",
+    "description": "Try the Common Room campus café checkout.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

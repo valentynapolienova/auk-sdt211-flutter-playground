@@ -23,6 +23,6 @@ For a phone or emulator, run `flutter devices` and replace `chrome` with its dev
 | Lecture | Demo | Classwork |
 | --- | --- | --- |
 | 01 · Introduction, Setup & AI Workflow | [Run, edit and hot reload your first app](weeks/01-booking-limit/demo/) | [Can a three-seat event take four bookings?](weeks/01-booking-limit/classwork/) |
-| 02 · Product Discovery & Design | — | [Which event fits? Test three designs with a partner](weeks/02-product-design/classwork/) |
+| 02 · Product Discovery & Design | — | [Find and fix the UI](weeks/02-product-design/classwork/) |
 
 To save your experiments on GitHub, fork this repo and clone your fork. Commit your changes there.
