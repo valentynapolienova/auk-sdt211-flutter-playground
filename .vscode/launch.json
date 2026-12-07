@@ -65,6 +65,20 @@
       "request": "launch",
       "cwd": "${workspaceFolder}/weeks/03-dart-flutter-foundations/classwork/starter",
       "program": "${workspaceFolder}/weeks/03-dart-flutter-foundations/classwork/starter/lib/main.dart"
+    },
+    {
+      "name": "04 · Demo · Campus sign-in",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/weeks/04-state-cubit/demo",
+      "program": "${workspaceFolder}/weeks/04-state-cubit/demo/lib/main.dart"
+    },
+    {
+      "name": "04 · Classwork · Compare setState and Cubit",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/weeks/04-state-cubit/classwork/starter",
+      "program": "${workspaceFolder}/weeks/04-state-cubit/classwork/starter/lib/main.dart"
     }
   ]
 }

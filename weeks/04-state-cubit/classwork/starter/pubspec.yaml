@@ -1,0 +1,16 @@
+name: campus_sign_in
+description: AUK SDT 211 Lecture 4 state management experiment.
+publish_to: none
+version: 1.0.0
+environment:
+  sdk: ^3.14.0
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  flutter_bloc: ^9.1.2
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true

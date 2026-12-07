@@ -25,5 +25,6 @@ For a phone or emulator, run `flutter devices` and replace `chrome` with its dev
 | 01 · Introduction, Setup & AI Workflow | [Run, edit and hot reload your first app](weeks/01-booking-limit/demo/) | [Can a three-seat event take four bookings?](weeks/01-booking-limit/classwork/) |
 | 02 · Product Discovery & Design | — | [Find and fix the UI](weeks/02-product-design/classwork/) |
 | 03 · Dart & Flutter Foundations | [Dart examples, layout and SVG assets](weeks/03-dart-flutter-foundations/demo/) | [Recreate a screen and fix its overflow](weeks/03-dart-flutter-foundations/classwork/) |
+| 04 · State, Cubit & User Interaction | [Campus sign-in: state and ownership](weeks/04-state-cubit/demo/) | [Compare setState and Cubit](weeks/04-state-cubit/classwork/) |
 
 To save your experiments on GitHub, fork this repo and clone your fork. Commit your changes there.
