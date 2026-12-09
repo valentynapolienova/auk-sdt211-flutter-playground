@@ -79,6 +79,27 @@
       "request": "launch",
       "cwd": "${workspaceFolder}/weeks/04-state-cubit/classwork/starter",
       "program": "${workspaceFolder}/weeks/04-state-cubit/classwork/starter/lib/main.dart"
+    },
+    {
+      "name": "05 · Demo · Routes and motion",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/weeks/05-routing-motion/demo",
+      "program": "${workspaceFolder}/weeks/05-routing-motion/demo/lib/main.dart"
+    },
+    {
+      "name": "05 · Demo · URL routing",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/weeks/05-routing-motion/demo",
+      "program": "${workspaceFolder}/weeks/05-routing-motion/demo/lib/router_main.dart"
+    },
+    {
+      "name": "05 · Classwork · Repair navigation and motion",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/weeks/05-routing-motion/classwork/starter",
+      "program": "${workspaceFolder}/weeks/05-routing-motion/classwork/starter/lib/main.dart"
     }
   ]
 }
