@@ -27,5 +27,6 @@ For a phone or emulator, run `flutter devices` and replace `chrome` with its dev
 | 03 · Dart & Flutter Foundations | [Dart examples, layout and SVG assets](weeks/03-dart-flutter-foundations/demo/) | [Recreate a screen and fix its overflow](weeks/03-dart-flutter-foundations/classwork/) |
 | 04 · State, Cubit & User Interaction | [Campus sign-in: state and ownership](weeks/04-state-cubit/demo/) | [Compare setState and Cubit](weeks/04-state-cubit/classwork/) |
 | 05 · Routing, Animations & Performance | [Routes, URL routing and motion](weeks/05-routing-motion/demo/) | [Repair navigation and motion](weeks/05-routing-motion/classwork/) |
+| 06 · API, JSON & Async | [Controlled responses and live Open Library request](weeks/06-api-async/demo/) | [Handle slow, empty and failed API responses](weeks/06-api-async/classwork/) |
 
 To save your experiments on GitHub, fork this repo and clone your fork. Commit your changes there.

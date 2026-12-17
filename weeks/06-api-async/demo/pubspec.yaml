@@ -1,0 +1,17 @@
+name: api_async
+description: SDT 211 API, JSON and async lab.
+publish_to: none
+version: 1.0.0
+environment:
+  sdk: ^3.14.0
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: 1.13.0
+  flutter_bloc: 9.1.1
+  http: 1.6.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true

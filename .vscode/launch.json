@@ -100,6 +100,27 @@
       "request": "launch",
       "cwd": "${workspaceFolder}/weeks/05-routing-motion/classwork/starter",
       "program": "${workspaceFolder}/weeks/05-routing-motion/classwork/starter/lib/main.dart"
+    },
+    {
+      "name": "06 · Demo · API response lab",
+      "request": "launch",
+      "type": "dart",
+      "cwd": "${workspaceFolder}/weeks/06-api-async/demo",
+      "program": "${workspaceFolder}/weeks/06-api-async/demo/lib/main.dart"
+    },
+    {
+      "name": "06 · Demo · Live books API",
+      "request": "launch",
+      "type": "dart",
+      "cwd": "${workspaceFolder}/weeks/06-api-async/demo",
+      "program": "${workspaceFolder}/weeks/06-api-async/demo/lib/live_main.dart"
+    },
+    {
+      "name": "06 · Classwork · Handle API responses",
+      "request": "launch",
+      "type": "dart",
+      "cwd": "${workspaceFolder}/weeks/06-api-async/classwork/starter",
+      "program": "${workspaceFolder}/weeks/06-api-async/classwork/starter/lib/main.dart"
     }
   ]
 }
